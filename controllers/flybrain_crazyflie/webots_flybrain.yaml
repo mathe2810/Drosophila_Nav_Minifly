@@ -1,0 +1,33 @@
+# Overrides of FlyDrones' defaults.yaml for the Webots Crazyflie.
+# Everything not listed here (LIF parameters, input/output groups, decoder terms,
+# DNg02 tonic bias) is exactly the FlyDrones default, so the brain is identical
+# to the one in the browser demo.
+
+brain:
+  source: minifly          # or a .npz from `flydrones build-brain` (real MaleCNS)
+
+vision:
+  # The Crazyflie camera is 324x324. Keep the aspect ratio square so vertical and
+  # horizontal flow are scaled equally (FlyDrones' default is 96x72 for a 4:3 webcam).
+  width: 96
+  height: 96
+
+safety:
+  max_alt_m: 2.2           # room is 2.7 m high
+  min_alt_m: 0.3
+  geofence_radius_m: 2.6   # room is 6 x 6 m, centred on the origin
+  max_flight_s: 1800       # simulation: allow long sessions
+
+control:
+  takeoff_height_m: 1.0
+  takeoff_s: 3.0           # PID-only climb before the brain takes over
+  v_max: 0.5               # m/s at forward = 1   (same as FlyDrones' Crazyflie adapter)
+  vz_max: 0.3              # m/s at throttle = 1  (same as FlyDrones' Crazyflie adapter)
+  yaw_rate_max: 1.6        # rad/s at yaw = 1     (~90 deg/s, same as the adapter)
+  cruise: 0.5              # forward command when cruise is toggled with C
+  # Giant-fiber escape, Webots stand-in for a fly's take-off jump
+  # (the browser swat game does the same with SimDrone.jump()).
+  escape_jump_m: 0.45      # height target = current altitude + this on the giant fiber's rising edge
+  escape_jump_up_mps: 1.2  # + a supervisor velocity kick (= SimDrone.jump() in the browser game):
+  escape_jump_back_mps: 0.8  # the GF fires ~0.2 s before contact, too late for the PID alone
+  escape_back: 0.8         # backward velocity command (x v_max) while escaping

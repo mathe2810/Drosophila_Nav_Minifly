@@ -1,0 +1,3 @@
+[submodule "FlyDrones"]
+	path = FlyDrones
+	url = https://github.com/SpikeCalls/FlyDrones.git

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# Webots project caches
+worlds/.*.wbproj
+# compiled Bitcraze C controller (rebuild with `make` in controllers/crazyflie)
+controllers/crazyflie/crazyflie
+controllers/crazyflie/build/

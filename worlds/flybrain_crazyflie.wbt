@@ -1,0 +1,150 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/bitcraze/crazyflie/protos/Crazyflie.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+
+WorldInfo {
+  info [
+    "FlyBrain Crazyflie: the MiniFly spiking connectome (FlyDrones) pilots a Crazyflie."
+    "Camera -> T4/T5, LPLC2/LC4 -> LIF network -> DNg02 / DNp03 / DNp01 -> velocity-height PID."
+    "Keys: 1 palm, 2 fist, 3/4 hand left/right, 5 rush, 6 drop, 0 camera only, S swat, C cruise, L land."
+  ]
+  title "FlyBrain Crazyflie"
+}
+Viewpoint {
+  orientation -0.2 0.25 0.95 1.2
+  position -3.4 -2.4 1.9
+  follow "Crazyflie"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+PointLight {
+  attenuation 0 0 1
+  intensity 6
+  location 0 0 2.5
+}
+Floor {
+  size 6 6
+}
+
+# ---- textured room: optic flow needs texture on every wall
+DEF WALL_N Solid {
+  translation 0 3.05 1.35
+  children [
+    DEF WALL_SHAPE_X Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [ "textures/flybrain_wall.png" ]
+          filtering 0
+        }
+        roughness 1
+        metalness 0
+        textureTransform TextureTransform {
+          scale 3 1.4
+        }
+      }
+      geometry Box {
+        size 6.2 0.1 2.7
+      }
+    }
+  ]
+  name "wall north"
+  boundingObject Box {
+    size 6.2 0.1 2.7
+  }
+}
+DEF WALL_S Solid {
+  translation 0 -3.05 1.35
+  children [
+    USE WALL_SHAPE_X
+  ]
+  name "wall south"
+  boundingObject Box {
+    size 6.2 0.1 2.7
+  }
+}
+DEF WALL_E Solid {
+  translation 3.05 0 1.35
+  rotation 0 0 1 1.5708
+  children [
+    USE WALL_SHAPE_X
+  ]
+  name "wall east"
+  boundingObject Box {
+    size 6.2 0.1 2.7
+  }
+}
+DEF WALL_W Solid {
+  translation -3.05 0 1.35
+  rotation 0 0 1 1.5708
+  children [
+    USE WALL_SHAPE_X
+  ]
+  name "wall west"
+  boundingObject Box {
+    size 6.2 0.1 2.7
+  }
+}
+
+# ---- an obstacle to cruise at (like the "chair" in the FlyDrones room)
+DEF CHAIR Solid {
+  translation 1.5 0 0.6
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [ "textures/flybrain_checker.png" ]
+          filtering 0
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.5 0.5 1.2
+      }
+    }
+  ]
+  name "chair"
+  boundingObject Box {
+    size 0.5 0.5 1.2
+  }
+}
+
+# ---- the swatter: moved by the drone's supervisor controller, no collision
+# (like the browser demo's non-solid moving obstacles: the camera sees it, physics doesn't)
+DEF SWATTER Solid {
+  translation 0 0 -3
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [ "textures/flybrain_checker.png" ]
+          filtering 0
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.02 0.32 0.32
+      }
+    }
+  ]
+  name "swatter"
+}
+
+DEF FLY Crazyflie {
+  translation -1.5 0 0.015
+  controller "flybrain_crazyflie"
+  supervisor TRUE
+  extensionSlot [
+    Display {
+      name "brain_display"
+      width 420
+      height 300
+    }
+  ]
+}
