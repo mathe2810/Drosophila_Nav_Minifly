@@ -1,0 +1,41 @@
+INFO: baseline_nav: Starting controller: python3 -u baseline_nav.py --mode nobrain
+[flynav] baseline controller mode=nobrain; step 32 ms
+[flynav] t=   5.1 controller has the controls (nobrain)
+[flynav] t=   6.0 pos=( 4.00, 0.15,1.04) v=0.30 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.01 hits 0
+[flynav] t=   6.9 pos=( 4.00, 0.49,0.90) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.02 hits 0
+[flynav] t=   7.9 pos=( 4.00, 0.84,0.92) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.03 hits 0
+[flynav] t=   8.9 pos=( 4.00, 1.20,0.99) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.05 hits 0
+[flynav] t=   9.9 pos=( 4.00, 1.56,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.06 hits 0
+[flynav] t=  10.9 pos=( 4.00, 1.91,0.99) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.07 hits 0
+[flynav] t=  11.9 pos=( 4.00, 2.27,0.99) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.08 hits 0
+[flynav] t=  12.9 pos=( 4.00, 2.63,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.09 hits 0
+[flynav] t=  13.9 pos=( 4.00, 2.98,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.10 hits 0
+[flynav] t=  14.9 pos=( 4.00, 3.34,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.11 hits 0
+[flynav] t=  15.9 pos=( 4.00, 3.70,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.12 hits 0
+[flynav] t=  16.9 pos=( 4.00, 4.06,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.13 hits 0
+[flynav] t=  17.9 pos=( 4.00, 4.41,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.13 hits 0
+[flynav] t=  18.8 pos=( 4.00, 4.77,1.00) v=0.36 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 0
+[flynav] t=  19.4 COLLISION #1 at (4.00,4.95,1.00)
+[flynav] t=  19.8 pos=( 4.00, 4.93,1.00) v=0.16 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 1
+[flynav] t=  19.9 COLLISION #2 at (4.00,4.95,1.00)
+[flynav] t=  20.2 COLLISION #3 at (4.00,4.95,1.00)
+[flynav] t=  20.4 COLLISION #4 at (4.00,4.95,1.00)
+[flynav] t=  20.7 COLLISION #5 at (4.00,4.95,0.99)
+[flynav] t=  20.8 pos=( 4.00, 4.95,0.99) v=0.01 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 5
+[flynav] t=  20.9 COLLISION #6 at (4.00,4.95,0.99)
+[flynav] t=  21.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  22.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  23.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  24.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  25.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  26.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  27.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  28.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  29.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  30.8 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  31.7 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  32.7 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  33.7 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+[flynav] t=  34.7 pos=( 4.00, 4.95,0.99) v=0.00 cmd f+0.36 l+0.00 y+0.00 nobrain laps 0.14 hits 6
+INFO: baseline_nav: Terminating.
+[flynav] SUMMARY flight 30 s | distance 5.1 m | laps 0.14 | collisions 6 | flips 0 | min clearance 0.05 m

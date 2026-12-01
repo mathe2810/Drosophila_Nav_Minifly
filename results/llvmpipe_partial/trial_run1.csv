@@ -1,0 +1,4 @@
+run_id,plan,config,controller,cave,cave_seed,density,status,note,flight_s,distance_m,laps,abs_laps,collisions,flips,min_clearance_m,alt_min_m,alt_max_m,mean_speed_mps,wall_clock_s,flow_sat_rad_s,loom_floor_per_s,loom_sat_per_s
+trial__wallfollow__normal1,trial,wallfollow,baseline_nav,normal1,1,1.0,ok,,30,7.6,0.22,0.22,0,0,0.57,0.9,1.04,0.257,9,,,
+trial__nobrain__normal1,trial,nobrain,baseline_nav,normal1,1,1.0,ok,,30,5.1,0.14,0.14,6,0,0.05,0.9,1.04,0.172,9,,,
+trial__tuned__normal1,trial,tuned,flybrain_nav,normal1,1,1.0,ok,,30,8.4,0.1,0.1,0,0,0.58,1.06,1.49,0.285,39,0.6,0.25,0.8

@@ -1,0 +1,13 @@
+minifly-nav: 584 neurons, 7201 connections, 53990 synapses
+per side: T4a_front 24, T4a_lat 48, T4a_ven 24, T4a_dor 24, LPLC2 24, LC4 12, haltere 16, LPTC_tr 16, SPD_inh 8, VNT 12, DRS_inh 12, PVLP 20, LAL_inh 12, PVLP_inh 6, DNg02 15, DNp03 2, DNp01 1, DNfwd 10, DNslip 6
+
+stimulus                                  DNg02_L  DNg02_R  DNfwd_L  DNfwd_R DNslip_L DNslip_R  DNp03_L  DNp03_R  DNp01_L  DNp01_R
+rest                                         31.0     31.0     31.0     31.0      0.0      0.0      0.0      0.0      0.0      0.0
+wall on the LEFT  (T4a_lat_L 80 Hz)           4.1     53.5     14.4     14.9      0.0     43.0      0.0      0.0      0.0      0.0
+wall on the RIGHT (T4a_lat_R 80 Hz)          52.8      5.6     13.0     12.8     41.8      0.0      0.0      0.0      0.0      0.0
+narrow corridor (both sides 80 Hz)           30.2     32.3      1.1      1.2     43.5     42.8      0.0      0.0      0.0      0.0
+floor close (T4a_ven 80 Hz)                  68.5     69.7     31.0     31.0      0.0      0.0      0.0      0.0      0.0      0.0
+ceiling close (T4a_dor 80 Hz)                 1.0      1.0     31.0     31.0      0.0      0.0      0.0      0.0      0.0      0.0
+obstacle ahead-left (LPLC2/LC4 L)            26.3     31.0      1.0      1.0      0.0     16.5     79.0      0.0     61.0      0.0
+obstacle dead ahead (LPLC2/LC4 both)         28.2     31.0      1.0      1.0      0.0     15.3     75.5     10.0     58.0     56.0
+yawing right (haltere R 50 Hz)               48.0     31.0     31.0     31.0      0.0      0.0      0.0      0.0      0.0      0.0

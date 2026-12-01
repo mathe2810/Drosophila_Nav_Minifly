@@ -1,0 +1,21 @@
+[run_caves] plan=baselines: 20 runs, 0 already done, 20 to run, 1 in parallel, 240 s flight each -> results/caves.csv
+[run_caves] baselines__nobrain__normal1: ok | dist 5.1 m | laps 0.14 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__normal2: ok | dist 5.1 m | laps 0.14 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__normal3: ok | dist 5.1 m | laps 0.14 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__normal4: ok | dist 5.1 m | laps 0.14 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__normal5: ok | dist 5.1 m | laps 0.14 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__dense6: ok | dist 2.8 m | laps 0.09 | contacts 5 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__dense7: ok | dist 2.8 m | laps 0.09 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__dense8: ok | dist 2.8 m | laps 0.09 | contacts 5 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__dense9: ok | dist 4.7 m | laps 0.13 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__nobrain__dense10: ok | dist 5.1 m | laps 0.14 | contacts 6 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__normal1: ok | dist 63.3 m | laps 1.83 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__normal2: ok | dist 58.6 m | laps 1.64 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__normal3: ok | dist 59.9 m | laps 1.64 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__normal4: ok | dist 52.7 m | laps 1.41 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__normal5: ok | dist 59.1 m | laps 1.65 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__dense6: ok | dist 48.5 m | laps -0.56 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__dense7: ok | dist 44.5 m | laps -0.62 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__dense8: ok | dist 49.9 m | laps -1.42 | contacts 2 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__dense9: ok | dist 52.4 m | laps 1.41 | contacts 0 | flips 0 | wall 3 s
+[run_caves] baselines__wallfollow__dense10: ok | dist 55.9 m | laps 1.49 | contacts 0 | flips 0 | wall 3 s

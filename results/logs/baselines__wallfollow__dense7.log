@@ -1,0 +1,247 @@
+INFO: baseline_nav: Starting controller: python3 -u baseline_nav.py --mode wallfollow
+[flynav] baseline controller mode=wallfollow; step 32 ms
+[flynav] t=   5.1 controller has the controls (wallfollow)
+[flynav] t=   6.0 pos=( 4.00, 0.13,1.04) v=0.25 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.01 hits 0
+[flynav] t=   6.9 pos=( 4.00, 0.41,0.90) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.02 hits 0
+[flynav] t=   7.9 pos=( 4.00, 0.71,0.91) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.03 hits 0
+[flynav] t=   8.9 pos=( 4.00, 1.00,0.99) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.04 hits 0
+[flynav] t=   9.9 pos=( 4.00, 1.30,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.05 hits 0
+[flynav] t=  10.9 pos=( 4.00, 1.60,0.99) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.06 hits 0
+[flynav] t=  11.9 pos=( 4.00, 1.90,0.99) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.07 hits 0
+[flynav] t=  12.9 pos=( 3.99, 2.12,1.00) v=0.07 cmd f+0.00 l+0.00 y+0.50 wallfollow laps 0.08 hits 0
+[flynav] t=  13.9 pos=( 3.98, 2.14,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.00 wallfollow laps 0.08 hits 0
+[flynav] t=  14.9 pos=( 3.98, 2.15,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.00 wallfollow laps 0.08 hits 0
+[flynav] t=  15.9 pos=( 3.98, 2.15,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps 0.08 hits 0
+[flynav] t=  16.9 pos=( 3.98, 2.15,1.00) v=0.03 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.08 hits 0
+[flynav] t=  17.9 pos=( 3.77, 2.12,1.00) v=0.28 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.08 hits 0
+[flynav] t=  18.8 pos=( 3.59, 2.09,1.00) v=0.05 cmd f+0.00 l+0.00 y+0.50 wallfollow laps 0.08 hits 0
+[flynav] t=  19.8 pos=( 3.57, 2.08,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps 0.08 hits 0
+[flynav] t=  20.8 pos=( 3.51, 2.12,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps 0.09 hits 0
+[flynav] t=  21.8 pos=( 3.42, 2.17,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps 0.09 hits 0
+[flynav] t=  22.8 pos=( 3.35, 2.16,1.00) v=0.02 cmd f+0.00 l+0.00 y+0.00 wallfollow laps 0.09 hits 0
+[flynav] t=  23.8 pos=( 3.35, 2.16,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps 0.09 hits 0
+[flynav] t=  24.8 pos=( 3.35, 2.14,1.00) v=0.13 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.09 hits 0
+[flynav] t=  25.8 pos=( 3.36, 1.89,1.00) v=0.29 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.08 hits 0
+[flynav] t=  26.8 pos=( 3.38, 1.60,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.07 hits 0
+[flynav] t=  27.8 pos=( 3.39, 1.30,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.06 hits 0
+[flynav] t=  28.8 pos=( 3.41, 1.01,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.05 hits 0
+[flynav] t=  29.8 pos=( 3.43, 0.71,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.03 hits 0
+[flynav] t=  30.8 pos=( 3.44, 0.41,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.02 hits 0
+[flynav] t=  31.7 pos=( 3.46, 0.12,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps 0.01 hits 0
+[flynav] t=  32.7 pos=( 3.47,-0.18,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.01 hits 0
+[flynav] t=  33.7 pos=( 3.49,-0.48,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.02 hits 0
+[flynav] t=  34.7 pos=( 3.50,-0.78,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.03 hits 0
+[flynav] t=  35.7 pos=( 3.52,-1.07,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.05 hits 0
+[flynav] t=  36.7 pos=( 3.54,-1.37,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.06 hits 0
+[flynav] t=  37.7 pos=( 3.55,-1.67,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.07 hits 0
+[flynav] t=  38.7 pos=( 3.57,-1.96,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.08 hits 0
+[flynav] t=  39.7 pos=( 3.58,-2.26,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.09 hits 0
+[flynav] t=  40.7 pos=( 3.60,-2.56,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.10 hits 0
+[flynav] t=  41.7 pos=( 3.62,-2.86,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.11 hits 0
+[flynav] t=  42.7 pos=( 3.61,-3.07,1.00) v=0.12 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.11 hits 0
+[flynav] t=  43.6 pos=( 3.52,-3.09,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.11 hits 0
+[flynav] t=  44.6 pos=( 3.41,-3.17,1.00) v=0.25 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.12 hits 0
+[flynav] t=  45.6 pos=( 3.19,-3.34,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.13 hits 0
+[flynav] t=  46.6 pos=( 2.91,-3.38,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.14 hits 0
+[flynav] t=  47.6 pos=( 2.67,-3.29,1.00) v=0.09 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.14 hits 0
+[flynav] t=  48.6 pos=( 2.64,-3.27,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.14 hits 0
+[flynav] t=  49.6 pos=( 2.63,-3.27,1.00) v=0.09 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.14 hits 0
+[flynav] t=  50.6 pos=( 2.40,-3.34,1.00) v=0.29 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.15 hits 0
+[flynav] t=  51.6 pos=( 2.11,-3.36,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.16 hits 0
+[flynav] t=  52.6 pos=( 1.81,-3.37,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.17 hits 0
+[flynav] t=  53.6 pos=( 1.51,-3.38,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.18 hits 0
+[flynav] t=  54.6 pos=( 1.22,-3.40,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.20 hits 0
+[flynav] t=  55.6 pos=( 0.92,-3.41,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.21 hits 0
+[flynav] t=  56.5 pos=( 0.66,-3.43,1.00) v=0.10 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.22 hits 0
+[flynav] t=  57.5 pos=( 0.62,-3.44,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.22 hits 0
+[flynav] t=  58.5 pos=( 0.58,-3.42,1.00) v=0.09 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.22 hits 0
+[flynav] t=  59.5 pos=( 0.51,-3.36,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.23 hits 0
+[flynav] t=  60.5 pos=( 0.42,-3.30,1.00) v=0.12 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.23 hits 0
+[flynav] t=  61.5 pos=( 0.23,-3.39,1.00) v=0.13 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.24 hits 0
+[flynav] t=  62.5 pos=( 0.19,-3.40,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.24 hits 0
+[flynav] t=  63.5 pos=( 0.19,-3.40,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.24 hits 0
+[flynav] t=  64.5 pos=( 0.19,-3.41,1.00) v=0.03 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.24 hits 0
+[flynav] t=  65.5 pos=( 0.22,-3.62,1.00) v=0.28 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.24 hits 0
+[flynav] t=  66.5 pos=( 0.11,-3.66,1.00) v=0.11 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.25 hits 0
+[flynav] t=  67.5 pos=( 0.01,-3.64,1.00) v=0.10 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.25 hits 0
+[flynav] t=  68.4 pos=(-0.14,-3.77,1.00) v=0.28 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.26 hits 0
+[flynav] t=  69.4 pos=(-0.40,-3.88,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.27 hits 0
+[flynav] t=  70.4 pos=(-0.69,-3.84,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.28 hits 0
+[flynav] t=  71.4 pos=(-0.90,-3.63,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.29 hits 0
+[flynav] t=  72.4 pos=(-0.96,-3.51,1.00) v=0.03 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.29 hits 0
+[flynav] t=  73.4 pos=(-0.97,-3.50,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.29 hits 0
+[flynav] t=  74.4 pos=(-1.07,-3.43,1.00) v=0.26 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.30 hits 0
+[flynav] t=  75.4 pos=(-1.20,-3.35,1.00) v=0.04 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.30 hits 0
+[flynav] t=  76.4 pos=(-1.22,-3.35,1.00) v=0.01 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.31 hits 0
+[flynav] t=  77.4 pos=(-1.38,-3.54,0.99) v=0.28 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.31 hits 0
+[flynav] t=  78.4 pos=(-1.63,-3.42,1.00) v=0.23 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.32 hits 0
+[flynav] t=  79.4 pos=(-1.68,-3.38,1.01) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.32 hits 0
+[flynav] t=  80.4 pos=(-1.69,-3.38,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.32 hits 0
+[flynav] t=  81.3 pos=(-1.75,-3.38,1.00) v=0.22 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.33 hits 0
+[flynav] t=  82.3 pos=(-2.02,-3.40,1.00) v=0.29 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.34 hits 0
+[flynav] t=  83.3 pos=(-2.31,-3.41,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.34 hits 0
+[flynav] t=  84.3 pos=(-2.53,-3.43,1.00) v=0.07 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.35 hits 0
+[flynav] t=  85.3 pos=(-2.56,-3.44,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.35 hits 0
+[flynav] t=  86.3 pos=(-2.52,-3.66,0.99) v=0.28 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.35 hits 0
+[flynav] t=  87.3 pos=(-2.77,-3.76,1.00) v=0.29 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.35 hits 0
+[flynav] t=  88.3 pos=(-3.04,-3.68,1.01) v=0.17 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.36 hits 0
+[flynav] t=  89.3 pos=(-3.08,-3.66,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.36 hits 0
+[flynav] t=  90.3 pos=(-3.09,-3.66,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.36 hits 0
+[flynav] t=  91.3 pos=(-3.17,-3.72,1.00) v=0.27 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.36 hits 0
+[flynav] t=  92.3 pos=(-3.38,-3.87,1.00) v=0.11 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.36 hits 0
+[flynav] t=  93.2 pos=(-3.43,-3.80,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.37 hits 0
+[flynav] t=  94.2 pos=(-3.44,-3.71,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.37 hits 0
+[flynav] t=  95.2 pos=(-3.45,-3.61,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.37 hits 0
+[flynav] t=  96.2 pos=(-3.48,-3.51,1.00) v=0.18 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.37 hits 0
+[flynav] t=  97.2 pos=(-3.71,-3.40,1.00) v=0.29 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.38 hits 0
+[flynav] t=  98.2 pos=(-3.88,-3.17,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.39 hits 0
+[flynav] t=  99.2 pos=(-3.89,-2.87,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.40 hits 0
+[flynav] t= 100.2 pos=(-3.73,-2.63,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.40 hits 0
+[flynav] t= 101.2 pos=(-3.56,-2.46,1.00) v=0.08 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.40 hits 0
+[flynav] t= 102.2 pos=(-3.54,-2.44,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.40 hits 0
+[flynav] t= 103.2 pos=(-3.49,-2.38,1.00) v=0.23 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.40 hits 0
+[flynav] t= 104.2 pos=(-3.40,-2.26,1.00) v=0.05 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.41 hits 0
+[flynav] t= 105.2 pos=(-3.39,-2.24,1.00) v=0.00 cmd f+0.00 l+0.10 y+0.00 wallfollow laps -0.41 hits 0
+[flynav] t= 106.1 pos=(-3.57,-2.08,0.99) v=0.27 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.42 hits 0
+[flynav] t= 107.1 pos=(-3.44,-1.84,1.00) v=0.23 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.42 hits 0
+[flynav] t= 108.1 pos=(-3.40,-1.79,1.01) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.42 hits 0
+[flynav] t= 109.1 pos=(-3.39,-1.78,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.42 hits 0
+[flynav] t= 110.1 pos=(-3.40,-1.74,1.00) v=0.19 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.42 hits 0
+[flynav] t= 111.1 pos=(-3.41,-1.70,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.43 hits 0
+[flynav] t= 112.1 pos=(-3.38,-1.65,1.00) v=0.09 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.43 hits 0
+[flynav] t= 113.1 pos=(-3.34,-1.56,1.00) v=0.18 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.43 hits 0
+[flynav] t= 114.1 pos=(-3.43,-1.33,1.00) v=0.29 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.44 hits 0
+[flynav] t= 115.1 pos=(-3.44,-1.21,1.00) v=0.02 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.45 hits 0
+[flynav] t= 116.1 pos=(-3.45,-1.21,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.45 hits 0
+[flynav] t= 117.1 pos=(-3.45,-1.20,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.45 hits 0
+[flynav] t= 118.0 pos=(-3.52,-1.21,1.00) v=0.25 cmd f+0.00 l+0.00 y-0.50 wallfollow laps -0.45 hits 0
+[flynav] t= 119.0 pos=(-3.65,-1.06,0.99) v=0.27 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.46 hits 0
+[flynav] t= 120.0 pos=(-3.76,-0.79,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.47 hits 0
+[flynav] t= 121.0 pos=(-3.70,-0.51,1.01) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.48 hits 0
+[flynav] t= 122.0 pos=(-3.51,-0.29,1.00) v=0.25 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.49 hits 0
+[flynav] t= 123.0 pos=(-3.45,-0.24,1.00) v=0.02 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.49 hits 0
+[flynav] t= 124.0 pos=(-3.45,-0.24,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.49 hits 0
+[flynav] t= 125.0 pos=(-3.43,-0.15,1.00) v=0.24 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.49 hits 0
+[flynav] t= 126.0 pos=(-3.36, 0.12,1.00) v=0.29 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.51 hits 0
+[flynav] t= 127.0 pos=(-3.29, 0.40,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.52 hits 0
+[flynav] t= 128.0 pos=(-3.29, 0.71,1.00) v=0.30 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.53 hits 0
+[flynav] t= 129.0 pos=(-3.29, 1.01,1.00) v=0.33 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.55 hits 0
+[flynav] t= 130.0 pos=(-3.30, 1.32,1.00) v=0.31 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.56 hits 0
+[flynav] t= 130.9 pos=(-3.29, 1.63,1.00) v=0.30 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.57 hits 0
+[flynav] t= 131.9 pos=(-3.29, 1.93,1.00) v=0.32 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.58 hits 0
+[flynav] t= 132.9 pos=(-3.30, 2.24,1.00) v=0.32 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.59 hits 0
+[flynav] t= 133.9 pos=(-3.29, 2.55,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.60 hits 0
+[flynav] t= 134.9 pos=(-3.28, 2.85,1.00) v=0.31 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.61 hits 0
+[flynav] t= 135.9 pos=(-3.28, 3.16,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.62 hits 0
+[flynav] t= 136.9 pos=(-3.18, 3.28,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.63 hits 0
+[flynav] t= 137.9 pos=(-3.08, 3.26,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.63 hits 0
+[flynav] t= 138.9 pos=(-2.99, 3.22,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.63 hits 0
+[flynav] t= 139.9 pos=(-2.90, 3.18,1.00) v=0.10 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.63 hits 0
+[flynav] t= 140.9 pos=(-2.74, 3.30,1.00) v=0.27 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.64 hits 0
+[flynav] t= 141.9 pos=(-2.47, 3.40,1.00) v=0.28 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.65 hits 0
+[flynav] t= 142.8 pos=(-2.38, 3.41,1.00) v=0.02 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.65 hits 0
+[flynav] t= 143.8 pos=(-2.38, 3.41,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.65 hits 0
+[flynav] t= 144.8 pos=(-2.38, 3.41,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.65 hits 0
+[flynav] t= 145.8 pos=(-2.38, 3.51,1.00) v=0.27 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.66 hits 0
+[flynav] t= 146.8 pos=(-2.30, 3.77,1.00) v=0.33 cmd f+0.00 l+0.00 y-0.50 wallfollow laps -0.66 hits 0
+[flynav] t= 147.8 pos=(-2.17, 3.78,1.00) v=0.12 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.67 hits 0
+[flynav] t= 148.8 pos=(-2.06, 3.76,1.00) v=0.21 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.67 hits 0
+[flynav] t= 149.8 pos=(-1.82, 3.86,1.00) v=0.29 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.68 hits 0
+[flynav] t= 150.8 pos=(-1.53, 3.82,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.69 hits 0
+[flynav] t= 151.8 pos=(-1.31, 3.63,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.69 hits 0
+[flynav] t= 152.8 pos=(-1.24, 3.51,1.00) v=0.03 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.70 hits 0
+[flynav] t= 153.8 pos=(-1.24, 3.50,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.70 hits 0
+[flynav] t= 154.8 pos=(-1.16, 3.46,1.00) v=0.24 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.70 hits 0
+[flynav] t= 155.7 pos=(-0.92, 3.33,1.00) v=0.29 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.71 hits 0
+[flynav] t= 156.7 pos=(-0.79, 3.28,1.00) v=0.03 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.71 hits 0
+[flynav] t= 157.7 pos=(-0.78, 3.29,1.00) v=0.15 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.71 hits 0
+[flynav] t= 158.7 pos=(-0.61, 3.49,0.99) v=0.28 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.72 hits 0
+[flynav] t= 159.7 pos=(-0.35, 3.38,1.01) v=0.21 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.73 hits 0
+[flynav] t= 160.7 pos=(-0.30, 3.35,1.01) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.74 hits 0
+[flynav] t= 161.7 pos=(-0.30, 3.35,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.74 hits 0
+[flynav] t= 162.7 pos=(-0.20, 3.35,1.00) v=0.24 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.74 hits 0
+[flynav] t= 163.7 pos=( 0.07, 3.37,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.75 hits 0
+[flynav] t= 164.7 pos=( 0.37, 3.38,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.77 hits 0
+[flynav] t= 165.7 pos=( 0.67, 3.40,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.78 hits 0
+[flynav] t= 166.7 pos=( 0.83, 3.42,1.00) v=0.04 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.79 hits 0
+[flynav] t= 167.6 pos=( 0.84, 3.43,1.00) v=0.02 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.79 hits 0
+[flynav] t= 168.6 pos=( 0.91, 3.37,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.79 hits 0
+[flynav] t= 169.6 pos=( 0.99, 3.31,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.80 hits 0
+[flynav] t= 170.6 pos=( 1.14, 3.35,1.00) v=0.26 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.80 hits 0
+[flynav] t= 171.6 pos=( 1.30, 3.41,1.00) v=0.05 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.81 hits 0
+[flynav] t= 172.6 pos=( 1.32, 3.41,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.81 hits 0
+[flynav] t= 173.6 pos=( 1.32, 3.41,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.81 hits 0
+[flynav] t= 174.6 pos=( 1.32, 3.43,1.00) v=0.14 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.81 hits 0
+[flynav] t= 175.6 pos=( 1.31, 3.60,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.81 hits 0
+[flynav] t= 176.6 pos=( 1.47, 3.66,1.00) v=0.25 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.81 hits 0
+[flynav] t= 177.6 pos=( 1.70, 3.81,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.82 hits 0
+[flynav] t= 178.6 pos=( 2.00, 3.82,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.83 hits 0
+[flynav] t= 179.6 pos=( 2.25, 3.67,1.00) v=0.30 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.84 hits 0
+[flynav] t= 180.5 pos=( 2.35, 3.51,1.00) v=0.06 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.84 hits 0
+[flynav] t= 181.5 pos=( 2.36, 3.49,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.84 hits 0
+[flynav] t= 182.5 pos=( 2.38, 3.48,1.00) v=0.15 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.85 hits 0
+[flynav] t= 183.5 pos=( 2.61, 3.39,1.00) v=0.29 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.85 hits 0
+[flynav] t= 184.5 pos=( 2.84, 3.30,1.00) v=0.08 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.86 hits 0
+[flynav] t= 185.5 pos=( 2.87, 3.29,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.86 hits 0
+[flynav] t= 186.5 pos=( 2.87, 3.30,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.86 hits 0
+[flynav] t= 187.5 pos=( 2.92, 3.26,1.00) v=0.09 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.87 hits 0
+[flynav] t= 188.5 pos=( 3.00, 3.21,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.87 hits 0
+[flynav] t= 189.5 pos=( 3.16, 3.26,1.00) v=0.27 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.87 hits 0
+[flynav] t= 190.5 pos=( 3.39, 3.35,1.00) v=0.28 cmd f+0.30 l+0.10 y-0.60 wallfollow laps -0.88 hits 0
+[flynav] t= 191.5 pos=( 3.65, 3.40,1.00) v=0.13 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.88 hits 0
+[flynav] t= 192.4 pos=( 3.69, 3.41,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.88 hits 0
+[flynav] t= 193.4 pos=( 3.73, 3.42,1.00) v=0.20 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.88 hits 0
+[flynav] t= 194.4 pos=( 3.96, 3.57,1.00) v=0.29 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.88 hits 0
+[flynav] t= 195.4 pos=( 4.14, 3.58,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.89 hits 0
+[flynav] t= 196.4 pos=( 4.16, 3.49,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.89 hits 0
+[flynav] t= 197.4 pos=( 4.16, 3.39,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.89 hits 0
+[flynav] t= 198.4 pos=( 4.15, 3.29,1.00) v=0.10 cmd f+0.00 l-0.10 y+0.00 wallfollow laps -0.89 hits 0
+[flynav] t= 199.4 pos=( 4.23, 3.22,1.00) v=0.04 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.90 hits 0
+[flynav] t= 200.4 pos=( 4.24, 3.21,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.90 hits 0
+[flynav] t= 201.4 pos=( 4.24, 3.21,1.00) v=0.00 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.90 hits 0
+[flynav] t= 202.4 pos=( 4.36, 3.36,1.00) v=0.28 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.90 hits 0
+[flynav] t= 203.4 pos=( 4.46, 3.66,1.00) v=0.33 cmd f+0.30 l+0.15 y+0.00 wallfollow laps -0.89 hits 0
+[flynav] t= 204.4 pos=( 4.59, 3.92,1.00) v=0.17 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.89 hits 0
+[flynav] t= 205.3 pos=( 4.60, 3.97,1.00) v=0.01 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.89 hits 0
+[flynav] t= 206.3 pos=( 4.47, 4.02,0.99) v=0.38 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.88 hits 0
+[flynav] t= 207.3 pos=( 4.48, 4.29,0.99) v=0.29 cmd f+0.30 l+0.00 y-0.60 wallfollow laps -0.88 hits 0
+[flynav] t= 208.3 pos=( 4.59, 4.42,1.01) v=0.05 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.88 hits 0
+[flynav] t= 209.3 pos=( 4.60, 4.43,1.01) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.88 hits 0
+[flynav] t= 210.3 pos=( 4.60, 4.43,1.00) v=0.00 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.88 hits 0
+[flynav] t= 211.3 pos=( 4.58, 4.51,1.00) v=0.03 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.88 hits 0
+[flynav] t= 212.3 pos=( 4.58, 4.52,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.00 wallfollow laps -0.88 hits 0
+[flynav] t= 213.3 pos=( 4.58, 4.52,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.88 hits 0
+[flynav] t= 214.3 pos=( 4.58, 4.52,1.00) v=0.00 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.88 hits 0
+[flynav] t= 215.3 pos=( 4.44, 4.51,1.00) v=0.26 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.87 hits 0
+[flynav] t= 216.3 pos=( 4.16, 4.50,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.87 hits 0
+[flynav] t= 217.2 pos=( 3.86, 4.49,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.86 hits 0
+[flynav] t= 218.2 pos=( 3.56, 4.48,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.86 hits 0
+[flynav] t= 219.2 pos=( 3.26, 4.46,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.85 hits 0
+[flynav] t= 220.2 pos=( 2.97, 4.45,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.84 hits 0
+[flynav] t= 221.2 pos=( 2.67, 4.44,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.84 hits 0
+[flynav] t= 222.2 pos=( 2.37, 4.43,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.83 hits 0
+[flynav] t= 223.2 pos=( 2.08, 4.41,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.82 hits 0
+[flynav] t= 224.2 pos=( 1.78, 4.40,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.81 hits 0
+[flynav] t= 225.2 pos=( 1.48, 4.39,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.80 hits 0
+[flynav] t= 226.2 pos=( 1.18, 4.38,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.79 hits 0
+[flynav] t= 227.2 pos=( 0.89, 4.36,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.78 hits 0
+[flynav] t= 228.2 pos=( 0.59, 4.35,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.77 hits 0
+[flynav] t= 229.2 pos=( 0.29, 4.34,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.76 hits 0
+[flynav] t= 230.1 pos=(-0.01, 4.33,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.75 hits 0
+[flynav] t= 231.1 pos=(-0.30, 4.31,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.74 hits 0
+[flynav] t= 232.1 pos=(-0.60, 4.30,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.73 hits 0
+[flynav] t= 233.1 pos=(-0.90, 4.31,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.72 hits 0
+[flynav] t= 234.1 pos=(-1.20, 4.31,1.00) v=0.31 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.71 hits 0
+[flynav] t= 235.1 pos=(-1.49, 4.30,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.70 hits 0
+[flynav] t= 236.1 pos=(-1.79, 4.31,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.69 hits 0
+[flynav] t= 237.1 pos=(-2.09, 4.30,1.00) v=0.30 cmd f+0.30 l-0.15 y+0.00 wallfollow laps -0.68 hits 0
+[flynav] t= 238.1 pos=(-2.39, 4.31,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.67 hits 0
+[flynav] t= 239.1 pos=(-2.69, 4.31,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.66 hits 0
+[flynav] t= 240.1 pos=(-2.98, 4.30,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.65 hits 0
+[flynav] t= 241.1 pos=(-3.28, 4.29,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.65 hits 0
+[flynav] t= 242.0 pos=(-3.58, 4.28,1.00) v=0.31 cmd f+0.30 l-0.15 y+0.00 wallfollow laps -0.64 hits 0
+[flynav] t= 243.0 pos=(-3.88, 4.32,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.63 hits 0
+[flynav] t= 244.0 pos=(-4.18, 4.31,1.00) v=0.30 cmd f+0.30 l+0.00 y+0.00 wallfollow laps -0.63 hits 0
+[flynav] t= 245.0 pos=(-4.41, 4.30,1.00) v=0.07 cmd f+0.00 l+0.00 y+0.50 wallfollow laps -0.62 hits 0
+INFO: baseline_nav: Terminating.
+[flynav] SUMMARY flight 240 s | distance 44.5 m | laps -0.62 | collisions 0 | flips 0 | min clearance 0.08 m

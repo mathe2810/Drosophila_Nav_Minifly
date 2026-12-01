@@ -1,0 +1,9 @@
+[run_caves] plan=main: 20 runs, 0 already done, 20 to run, 3 in parallel, 240 s flight each -> results/caves.csv
+[run_caves] main__original__normal2: ok | dist 75.5 m | laps 1.04 | contacts 0 | flips 0 | wall 957 s
+[run_caves] main__original__normal3: ok | dist 76.1 m | laps 0.17 | contacts 0 | flips 0 | wall 1394 s
+[run_caves] main__original__normal4: ok | dist 76.9 m | laps 0.09 | contacts 0 | flips 0 | wall 1026 s
+[run_caves] plan=main: 20 runs, 3 already done, 17 to run, 3 in parallel, 240 s flight each -> results/caves.csv
+[run_caves] main__original__normal5: ok | dist 77.0 m | laps 1.69 | contacts 1 | flips 0 | wall 1247 s
+[run_caves] main__original__dense7: ok | dist 77.2 m | laps -0.59 | contacts 0 | flips 0 | wall 757 s
+[run_caves] main__original__dense6: ok | dist 64.9 m | laps -0.33 | contacts 1 | flips 0 | wall 2036 s
+[run_caves] plan=main: 20 runs, 6 already done, 14 to run, 1 in parallel, 240 s flight each -> results/caves.csv

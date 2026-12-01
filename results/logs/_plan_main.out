@@ -1,0 +1,21 @@
+[run_caves] plan=main: 20 runs, 0 already done, 20 to run, 1 in parallel, 240 s flight each -> results/caves.csv
+[run_caves] main__original__normal1: ok | dist 74.5 m | laps 0.55 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__original__normal2: ok | dist 76.9 m | laps -0.93 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__original__normal3: ok | dist 76.1 m | laps -0.41 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__original__normal4: ok | dist 76.0 m | laps 1.72 | contacts 0 | flips 0 | wall 63 s
+[run_caves] main__original__normal5: ok | dist 76.3 m | laps -0.37 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__original__dense6: ok | dist 73.6 m | laps -0.72 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__original__dense7: ok | dist 73.8 m | laps -0.54 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__original__dense8: ok | dist 72.8 m | laps -1.21 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__original__dense9: ok | dist 74.7 m | laps -0.76 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__original__dense10: ok | dist 74.1 m | laps -1.22 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__tuned__normal1: ok | dist 68.1 m | laps -0.37 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__tuned__normal2: ok | dist 67.9 m | laps -0.09 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__tuned__normal3: ok | dist 68.4 m | laps -0.14 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__tuned__normal4: ok | dist 67.8 m | laps -0.41 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__tuned__normal5: ok | dist 68.8 m | laps -0.09 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__tuned__dense6: ok | dist 68.6 m | laps -0.09 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__tuned__dense7: ok | dist 69.6 m | laps -0.19 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__tuned__dense8: ok | dist 69.6 m | laps -0.18 | contacts 0 | flips 0 | wall 61 s
+[run_caves] main__tuned__dense9: ok | dist 68.9 m | laps 0.09 | contacts 0 | flips 0 | wall 62 s
+[run_caves] main__tuned__dense10: ok | dist 66.6 m | laps -0.07 | contacts 0 | flips 0 | wall 61 s

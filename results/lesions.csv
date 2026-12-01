@@ -1,0 +1,10 @@
+variant,n_runs,criteria_passed_mean,criteria_passed_sd,C1_wall_left,C2_wall_right,C3_corridor,C4_floor,C5_ceiling,C6_obstacle_left,C7_dead_ahead,C8_haltere,lost_reflexes
+intact,30,8.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,none
+lesion:LPTC_tr,30,5.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,C1_wall_left; C2_wall_right; C3_corridor
+lesion:SPD_inh,30,4.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,1.0,C1_wall_left; C2_wall_right; C3_corridor; C7_dead_ahead
+lesion:VNT,30,7.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,C4_floor
+lesion:DRS_inh,30,7.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,C5_ceiling
+lesion:PVLP,30,6.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,C6_obstacle_left; C7_dead_ahead
+lesion:PVLP_inh,30,7.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,C7_dead_ahead
+lesion:LAL_inh,30,8.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,none
+lesion:haltere,30,7.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,C8_haltere
