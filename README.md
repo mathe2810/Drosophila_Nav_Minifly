@@ -20,6 +20,19 @@ pip install -e "FlyDrones[vision]"      # the LIF simulator, retina, decoder and
 webots worlds/flybrain_cave.wbt         # press play; the brain takes over after ~5 s
 ```
 
+### Live 3D brain (Fly Brain Live)
+
+While a `flybrain_*` world runs, the controller serves a live 3D view of the spiking network at **http://localhost:8765**. It shows every neuron in a cartoon fly-brain anatomy (optic lobes, central brain, GNG, VNC), glowing when it spikes. Synapses light up when their presynaptic neuron fires: green for excitatory, pink for inhibitory. Brain regions brighten with their firing rate, and side panels show the descending neurons and the flight commands.
+
+Without Webots, you can watch the brain react to a cycle of stimuli:
+
+```bash
+python3 controllers/brainviz/demo.py           # MiniFly-Nav
+python3 controllers/brainviz/demo.py minifly   # FlyDrones' MiniFly
+```
+
+To turn the view off, set `FLYBRAIN_VIZ=0`. To change the port, set `FLYBRAIN_VIZ_PORT=8780`.
+
 Check the MiniFly-Nav wiring without Webots:
 
 ```bash

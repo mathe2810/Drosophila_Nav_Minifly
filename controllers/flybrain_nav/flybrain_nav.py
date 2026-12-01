@@ -145,6 +145,13 @@ def main() -> None:
     hud = BrainHUD(disp, brain) if disp else None
     c = brain.connectome
     print(f"[flynav] {c.name}: {c.n} neurons, {c.weights.nnz} connections; step {ts} ms", flush=True)
+    viz = None
+    if os.environ.get("FLYBRAIN_VIZ", "1") != "0":  # live 3D brain in the browser (FLYBRAIN_VIZ=0 to disable)
+        sys.path.insert(0, str(HERE.parent / "brainviz"))
+        from brainviz import BrainViz, build_layout
+        role_of = {n: r for n, _k, _s, r, _note in POPULATIONS}
+        viz = BrainViz(build_layout(c.types, c.sides, [role_of[t] for t in c.types.astype(str)], c.weights,
+                                    notes={n: note for n, _k, _s, _r, note in POPULATIONS}, name="MiniFly-Nav")).start()
 
     start_pos = me.getField("translation").getSFVec3f()
     start_rot = me.getField("rotation").getSFRotation()
@@ -267,6 +274,9 @@ def main() -> None:
 
         tick += 1
         status = f"{phase}{' ESCAPE' if decoder.escape else ''}"
+        if viz:
+            viz.push(brain.last_counts, t, rates, {"throttle": cmd.throttle, "yaw": cmd.yaw, "forward": cmd.forward,
+                                                   "lateral": cmd.lateral}, status=f"{status} · tours {laps:.2f} · contacts {collisions}")
         if hud:
             hud.push(brain.last_counts)
             if tick % 2 == 0:

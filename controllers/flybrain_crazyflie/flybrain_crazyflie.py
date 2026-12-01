@@ -255,6 +255,17 @@ def main() -> None:
     hud = BrainDisplay(display, brain) if display else None
     swatter = Swatter(robot)
     print(f"[flybrain] {brain.connectome.summary()}")
+    viz = None
+    if os.environ.get("FLYBRAIN_VIZ", "1") != "0":  # live 3D brain in the browser (FLYBRAIN_VIZ=0 to disable)
+        sys.path.insert(0, str(HERE.parent / "brainviz"))
+        from brainviz import BrainViz, build_layout
+        con = brain.connectome
+        roles = np.array(["hidden"] * con.n, dtype=object)
+        for gname in brain.input_specs:
+            roles[con.group(gname)] = "input"
+        for gname in brain.output_specs:
+            roles[con.group(gname)] = "output"
+        viz = BrainViz(build_layout(con.types, con.sides, roles, con.weights, name="MiniFly (FlyDrones)")).start()
     print(f"[flybrain] camera {cam.getWidth()}x{cam.getHeight()}, step {ts} ms, brain dt {brain.net.p.dt} ms")
     print(__doc__.split("Keys")[1].split("controllerArgs")[0])
 
@@ -417,6 +428,9 @@ def main() -> None:
         status = (f"{phase}{' CRASHED' if crashed else ''} | {mode}{' +cruise' if cruise_on else ''}"
                   f" | {illusion.mode if g is not None else 'camera only'}{' | ESCAPE' if cmd.escape else ''}")
         tick += 1
+        if viz:
+            viz.push(brain.last_counts, t, rates, {"throttle": cmd.throttle, "yaw": cmd.yaw, "forward": cmd.forward,
+                                                   "lateral": cmd.lateral}, status=status)
         if hud:
             hud.push(brain.last_counts)
             if tick % 2 == 0:
