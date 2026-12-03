@@ -145,29 +145,31 @@ FLYNAV_TEST=240 xvfb-run -a webots --batch --mode=fast --no-rendering --stdout -
 
 ## 6. Results
 
-These are headless Webots R2025a runs on a CPU-only machine with software rendering (≈0.15× real time). The runs were **stopped early, before the planned 240 s**, so the numbers below are partial. Distance and laps come from the once-per-second position log. "Hits" are any physical contact counted by the supervisor while the brain was flying.
+The full, reproducible results are in [results/SUMMARY.md](../results/SUMMARY.md). Every number there is regenerated from the raw CSVs by `python3 experiments/make_summary.py`, and every CSV by one command in `experiments/`. In brief: Webots R2025a, GPU rendering, 240 s of flight per run, 5 normal and 5 dense caves.
 
-| run | world | config | brain flight time | distance | laps | hits | flips | altitude band | mean speed |
-|---|---|---|---|---|---|---|---|---|---|
-| A | `flybrain_cave.wbt` (34 rocks, seed 3) | original (`flow_sat` 1.0, loom floor 0.35) | 101 s | ~29 m | 0.65 | **0** | 0 | 0.97–1.35 m | 0.32 m/s |
-| B | `flybrain_cave_dense.wbt` (57 rocks, seed 8) | original | 74 s | ~21 m | 0.39 | **2** | 0 | 0.96–1.40 m | 0.32 m/s |
-| C | `flybrain_cave_dense.wbt` | **tuned** (current `nav_config.yaml`: `flow_sat` 0.6, loom floor 0.25 / sat 0.8) | 38 s | ~7.5 m | 0.03 | **0** | 0 | 1.04–1.58 m | 0.28 m/s |
+| controller | caves | contacts (runs with 0) | flips | net loop progress (m) | min clearance (m) |
+|---|---|---|---|---|---|
+| MiniFly-Nav, original gains | normal / dense | 5/5 / 5/5 | 0 | 25.5 ± 18.0 / 28.5 ± 9.9 | 0.30 / 0.16 |
+| MiniFly-Nav, tuned gains (`nav_config.yaml`) | normal / dense | 5/5 / 5/5 | 0 | 7.0 ± 5.0 / 4.0 ± 1.8 | 0.31 / 0.29 |
+| Bitcraze wall-follower (range sensors) | normal / dense | 5/5 / 4/5 | 0 | 52.3 ± 4.8 / 35.2 ± 14.9 | 0.15 / 0.10 |
+| No brain (constant speed) | normal / dense | 0/5 / 0/5 | 0 | stuck at the first obstacle | 0.05 |
 
-What these show:
+What this shows:
 
-- **Run A** flew two thirds of the loop with no contact. It went through two 90° corners and past rock outcrops, stalactites and stalagmites. It stayed in the 1.0–1.35 m height band of the 2.2 m cave purely from the ventral/dorsal flow balance.
-- **Run B**, the dense cave with the original tuning, hit twice. The analysed hit happened while it was hugging the outer wall after a corner: a hanging rock protruding 0.4 m from the wall produced only weak expansion (1/TTC ≈ 0.43 /s → LPLC2 ≈ 16 Hz). The fix was making the side-flow and looming inputs more sensitive, which gives run C's config.
-- **Run C**, the tuned config in the dense cave, had no hits in 38 s. But it was much more cautious: it braked and turned around repeatedly in a cluttered stretch near the start (y ≈ 1–2 m), so it made almost no forward progress. Run C is **too short to conclude** that the tuning fixed the collisions. It only shows the trade-off: more sensitivity means fewer risky approaches but slower exploration.
-- **No flips** happened in any of these runs, after the fixes in §4 (rate/command/setpoint smoothing and full derotation). The very first version flipped about 17 times per minute.
+- **Collisions.** The brain never touched the cave in 20 runs of 240 s (both gain sets) and never flipped.
+- **Progress.** It explores much less efficiently than the range-sensor wall-follower. It flies about 75 m per run, but much of that is lateral zig-zag. The original gains make more net progress around the loop than the tuned ones, which are more cautious: they keep more clearance in dense caves but often turn back.
+- **Sensitivity.** In the sensitivity grid, progress rises with `flow_sat_rad_s` (≥ 0.8) and `loom_floor_per_s`, at a cost of fewer than one contact per run (n = 3).
+- **Reflexes.** The reflex probe passes 8/8 criteria on 30 networks (10 wirings × 3 LIF seeds), and each lesion removes exactly the reflexes of its pathway.
 
-To get a complete result, run the headless scoring command above on a machine with a GPU, or just watch it in the Webots window.
+The limitations are in the same file:
+- contacts are counted as onsets, not time in contact;
+- clearance only uses the horizontal sensors;
+- runs are deterministic, so n = number of caves;
+- only one wiring has flown.
 
 ## 7. Honest notes and next steps
 
 - **What's engineered.** LPTC_tr, SPD_inh, VNT, DRS_inh, DNfwd and DNslip are functional stand-ins with no single identified fly cell type. The real circuits for flow-based centering and speed control in Drosophila are only partly mapped. Derotation is done in software.
 - **Textureless walls are invisible.** Optic flow needs texture, and white walls give no flow. The Bitcraze apartment world has plain walls, so expect the drone to fly into them unless you texture them.
 - **It never stops.** The tonic DNfwd drive means it always explores. A hover state would need a second internal state (like the real fly's flight / no-flight switch).
-- **Ideas to try next:**
-  - Rear eye: backing off is currently blind.
-  - Learning: dopamine-like weight changes on collisions, in the style of DOOMFLY.
-  - Replace the engineered populations with real MaleCNS cell types (e.g. search the connectome for neurons downstream of lobula-plate T4a that reach descending neurons).
+- **Next steps:** see [FUTURE_WORK.md](FUTURE_WORK.md): reinforcement learning on the connectome, stronger evaluation, rear eye, real cell types.

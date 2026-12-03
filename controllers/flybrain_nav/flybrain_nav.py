@@ -141,8 +141,8 @@ def main() -> None:
     retina = NavRetina(cams, cfg)
     safety = SafetyGovernor(cfg)
     pid = pid_velocity_fixed_height_controller()
-    # FLYBRAIN_HUD=0 skips drawing on the Display: in `--no-rendering` batch runs the queued drawings slow
-    # Webots down over time. It has no effect on control (verified: identical trajectories).
+    # FLYBRAIN_HUD=0 skips drawing on the on-drone Display (used for headless batch runs). It has no
+    # effect on control (verified: identical trajectories).
     disp = robot.getDevice("brain_display") if os.environ.get("FLYBRAIN_HUD", "1") != "0" else None
     hud = BrainHUD(disp, brain) if disp else None
     c = brain.connectome
